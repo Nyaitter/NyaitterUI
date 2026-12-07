@@ -1,7 +1,7 @@
 {
   "name": "nyaitter-ui",
   "version": "0.2.0",
-  "description": "Nyaitter の画面をそろえる CSS と部品集",
+  "description": "Nyaitter \u306e\u753b\u9762\u3092\u305d\u308d\u3048\u308b CSS \u3068\u90e8\u54c1\u96c6",
   "license": "MIT",
   "repository": {
     "type": "git",
@@ -45,8 +45,8 @@
     "build": "npm run build:esm && npm run build:cjs && npm run build:browser && npm run build:css",
     "build:esm": "esbuild src/index.js --bundle --format=esm --outfile=dist/index.js",
     "build:cjs": "esbuild src/index.js --bundle --format=cjs --outfile=dist/index.cjs",
-    "build:browser": "esbuild src/index.js --bundle --format=iife --global-name=NyaitterUI --outfile=dist/nyaitter-ui.js",
-    "build:css": "esbuild src/nyaitter-ui.css --bundle --outfile=dist/nyaitter-ui.css"
+    "build:browser": "esbuild src/index.js --bundle --format=iife --global-name=NyaitterUI --outfile=dist/nyaitter-ui.js --minify",
+    "build:css": "esbuild src/nyaitter-ui.css --bundle --outfile=dist/nyaitter-ui.css --minify"
   },
   "devDependencies": {
     "esbuild": "^0.25.0"
