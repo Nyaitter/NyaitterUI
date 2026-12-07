@@ -1,1 +1,4 @@
-{"name": "nyaitter-ui", "include": ["dist/**"]}
+{
+  "name": "nyaitter-ui",
+  "include": ["dist/nyaitter-ui.js", "dist/nyaitter-ui.css"]
+}
