@@ -303,13 +303,19 @@
 .nui-tabs {
     display: flex;
     min-width: 0;
-    flex-wrap: wrap;
+    max-width: 100%;
+    flex-wrap: nowrap;
+    overflow-x: auto;
+    overflow-y: hidden;
+    overscroll-behavior-x: contain;
     gap: 0.25rem;
     border-bottom: 1px solid var(--nui-border);
 }
 
 .nui-tab {
     box-sizing: border-box;
+    flex: 0 0 auto;
+    white-space: nowrap;
     padding: 0.6rem 0.9rem;
     border: 0;
     border-bottom: 2px solid transparent;
